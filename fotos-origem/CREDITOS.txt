@@ -1,0 +1,52 @@
+De onde vieram as imagens de origem
+===================================
+
+MATERIAL ENVIADO PELO CLIENTE (19/11/2026)
+-------------------------------------------
+  logo-pam.png             logotipo (grafite e cinza sobre branco). O script gera
+                           a versao transparente, a versao branca do rodape e os
+                           favicons a partir dele.
+  equipe-manutencao.webp   mecanico com uniforme, capacete e logo da PAM fazendo
+                           manutencao numa bomba. Usada inteira na secao "Sobre"
+                           e recortada (maos, chave e bomba) no card "Manutencao
+                           em geral".
+  prototipo-hero.webp      esboco da hero aprovado. Nao e usado pelo site: fica
+                           aqui so como referencia visual.
+  cartao-visita.png        cartao de visita (fonte dos contatos e do endereco).
+                           Nao e usado pelo site.
+
+  Portfolio — fotos de pecas feitas pela PAM ("Fotos portifolio pam.zip" e
+  "Fotos portifolio pam 2.zip"). Os PNGs originais foram convertidos para WebP
+  de alta qualidade (q90) para o repositorio ficar leve; nao houve corte.
+    proj-eixos-roscados.webp        eixos torneados com rosca e porca sextavada
+    proj-flanges.webp               quatro flanges com furo central e furacao
+    proj-rodas-dentadas.webp        pilhas de rodas dentadas fundidas e usinadas
+    proj-pinos-buchas.webp          pinos e buchas torneados
+    proj-polia.webp                 polia de varios canais, na placa do torno
+    proj-discos-flangeados.webp     disco e cubos flangeados com furacao
+    proj-engrenagens-conicas.webp   par de engrenagens conicas e paquimetro
+    proj-buchas-roscadas.webp       buchas e porca com rosca externa (tambem e
+                                    a foto do card "Torno")
+    proj-dispositivo.webp           peca com base flangeada e alavanca
+    proj-flanges-prisioneiros.webp  flanges com prisioneiros e porcas
+    proj-lote-pinos.webp            caixas com lote de pinos roscados
+    proj-aneis-tampas.webp          aneis e tampas torneados
+
+
+FOTOS DO BANCO DE IMAGENS PEXELS
+--------------------------------
+Licenca Pexels: uso gratuito, inclusive comercial, sem precisar dar credito.
+Nao e permitido revender a foto sem alteracao nem dar a entender que a pessoa
+fotografada apoia/endossa a empresa. Texto da licenca: https://www.pexels.com/license/
+
+  hero-usinagem.jpg     https://www.pexels.com/photo/10406128/
+                        fresa de topo usinando um bloco, com cavacos — a mais
+                        parecida com a foto do esboco
+  card-fresa.jpg        https://www.pexels.com/photo/8865189/
+  card-solda.jpg        https://www.pexels.com/photo/27630177/
+  faixa-processo.jpg    https://www.pexels.com/photo/8956445/
+
+Sao fotos ILUSTRATIVAS: mostram o tipo de servico, nao a oficina da PAM.
+Nenhuma delas e usada no site da Pastri (que fica na mesma cidade). Quando o
+cliente mandar fotos reais da oficina, do torno, da fresa e da solda, salve com
+o mesmo nome e rode "npm run imagens".
