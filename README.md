@@ -95,12 +95,9 @@ Ao mexer no FAQ, mude o texto **nos dois lugares**: no `<details>` visível e no
 
 ## O que ainda falta (informação que o cliente precisa mandar)
 
-- **Bairro e CEP** — no cartão de visita o bairro aparece cortado ("Jd. S..."). Hoje o site mostra
-  só "R. Rio Capiberibe, 150 — Campo Limpo Paulista/SP". Não foi inventado nada.
+- **CEP** — o endereço (Av. Dom Pedro, 1613 — Jardim Guanciale) ainda não tem CEP no site.
 - **Confirmar o e-mail** `pamusinagem@gmail.com` — no cartão ele aparece cortado no fim
   ("pamusinagem@gmail.c").
-- **Confirmar se o (11) 98379-9735 também é WhatsApp** — hoje o site usa o (11) 97172-1917 para
-  WhatsApp e o 98379-9735 para ligação.
 - **Link do Facebook** — o cartão cita "Pam Usinagem" no Facebook, mas sem o endereço da página.
 - **Horário de atendimento** e **coordenadas exatas** (o `geo` usa o centro de Campo Limpo Paulista).
 - **Fotos reais** da oficina, do torno, da fresa e da solda, para tirar as fotos de banco de imagens
