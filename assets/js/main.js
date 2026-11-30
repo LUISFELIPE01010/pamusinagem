@@ -120,6 +120,25 @@
     entradas.forEach(function (el) { rev.observe(el); });
   }
 
+  /* ---------- 5b. Videos da secao de pre-moldados ---------- */
+  // Loops curtos e sem audio: so tocam enquanto estao na tela (economiza bateria e dados).
+  // Quem pediu menos movimento no aparelho ve so a imagem de capa.
+  var videos = $$("video[data-pm-video]");
+  if (videos.length && !reduz && "IntersectionObserver" in window) {
+    var tocar = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        var v = en.target;
+        if (en.isIntersecting) {
+          var p = v.play();
+          if (p && p.catch) p.catch(function () {});
+        } else {
+          v.pause();
+        }
+      });
+    }, { threshold: 0.35 });
+    videos.forEach(function (v) { tocar.observe(v); });
+  }
+
   /* ---------- 6. Formulario -> WhatsApp ---------- */
   var form = $("#form-orcamento");
   if (!form) return;

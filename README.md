@@ -69,6 +69,20 @@ nele virou variável no CSS:
 - **Logo**: o arquivo do cliente é grafite sobre branco. O script gera a versão transparente para
   o cabeçalho e uma versão branca para o rodapé.
 
+## Seção "Pré-moldados" (destaque)
+
+Fica logo abaixo da faixa de diferenciais (`id="pre-moldados"` no `index.html`) e tem atalhos no menu
+(item "Pré-moldados — Novo"), na hero (etiqueta "Novo") e no formulário. Os botões abrem o WhatsApp com a
+mensagem do serviço já preenchida.
+
+- **Fotos** — originais em `fotos-origem/pre-moldados/`; para trocar, salve a nova com o mesmo nome e rode
+  `node scripts/gerar-pre-moldados.cjs`.
+- **Vídeos** — loops curtos, mudos, em `assets/video/pm-*.mp4` (menos de 700 kB cada). Só tocam enquanto aparecem na
+  tela; com "reduzir movimento" ligado no aparelho aparece só a imagem de capa (`pm-poster-*`). O comando do
+  `ffmpeg` para refazer um vídeo está no topo de `scripts/gerar-pre-moldados.cjs`.
+- **Textos** — os títulos, a lista de serviços e as legendas foram escritos a partir do que as fotos e os vídeos
+  mostram; confirme com o cliente e ajuste no `index.html`.
+
 ## Trocar as fotos
 
 1. Salve a foto nova em `fotos-origem/`, com o mesmo nome do arquivo que você quer substituir.
