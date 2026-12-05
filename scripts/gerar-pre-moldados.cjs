@@ -35,11 +35,14 @@ const FOTOS = {
   'pm-montagem-vedacao':  { de: 'montagem-vedacao.jpg',  larguras: [480, 720] },
   'pm-recuperacao-pecas': { de: 'recuperacao-pecas.jpg', larguras: [480, 720] },
   'pm-camisas-cilindro':  { de: 'camisas-cilindro.jpg',  larguras: [640, 960] },
+  'pm-batedor':           { de: 'batedor.jpg',           larguras: [480, 720] },
 };
 const POSTERS = {
   'pm-poster-macaco-vermelho': { de: 'poster-macaco-vermelho.png', larguras: [480] },
   'pm-poster-embolo':          { de: 'poster-embolo.png',          larguras: [480] },
   'pm-poster-pecas-usinadas':  { de: 'poster-pecas-usinadas.png',  larguras: [800] },
+  'pm-poster-rosca-laje':      { de: 'poster-rosca-laje.png',      larguras: [432] },
+  'pm-poster-batedor':         { de: 'poster-batedor.png',         larguras: [384] },
 };
 
 (async () => {

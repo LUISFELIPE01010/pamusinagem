@@ -637,6 +637,9 @@ p{margin:0}
 .pm__tile figcaption b{display:block;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--az-400)}
 .pm__tile figcaption h3{margin-top:.3rem;font-size:1rem;line-height:1.25}
 .pm__tile--wide{grid-column:1 / -1;aspect-ratio:16/10}
+/* no celular esta foto ocupa a linha toda (fecha o par de colunas); no computador volta a ser um quadro vertical */
+.pm__tile--wm{grid-column:1 / -1;aspect-ratio:16/10}
+.pm__tile--wm img{object-position:50% 42%}
 .pm__cta{grid-column:1 / -1;aspect-ratio:auto;display:flex;flex-direction:column;justify-content:center;gap:.8rem;padding:1.8rem 1.5rem;background:var(--az-600);color:#fff;transition:background-color .2s ease}
 .pm__cta:hover{background:var(--az-700)}
 .pm__cta-t{font-family:var(--font-titulo);font-size:clamp(1.4rem,3vw,1.9rem);font-weight:800;line-height:1.12}
@@ -654,7 +657,9 @@ p{margin:0}
   .pm__chips{grid-template-columns:1fr}
   .pm__media{grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem}
   .pm__tile--wide{grid-column:span 2;aspect-ratio:auto}
-  .pm__cta{grid-column:span 2;aspect-ratio:auto;padding:2rem}
+  .pm__tile--wm{grid-column:auto;aspect-ratio:3/4}
+  .pm__tile--wm img{object-position:50% 50%}
+  .pm__cta{grid-column:span 3;aspect-ratio:auto;padding:2rem}
 }
 @media (prefers-reduced-motion:reduce){
   .pm__badge i{animation:none}
