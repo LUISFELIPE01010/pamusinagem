@@ -44,6 +44,17 @@
   ],
   "redirects": [
     {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "pamusinagem.vercel.app"
+        }
+      ],
+      "destination": "https://www.pamusinagem.com.br/$1",
+      "permanent": true
+    },
+    {
       "source": "/home",
       "destination": "/",
       "permanent": true
